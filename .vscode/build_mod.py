@@ -2,6 +2,16 @@ import re
 import zipfile
 from pathlib import Path
 
+ignore = {
+    ".vscode",
+    "builds",
+    "README.md",
+    "khon_hunter_logo.png",
+    ".gitignore",
+    "LICENSE",
+    ".git"
+}
+
 root = Path.cwd()
 ini_path = root / "mod.ini"
 
@@ -56,7 +66,7 @@ with zipfile.ZipFile(
     for path in root.rglob("*"):
         relative = path.relative_to(root)
 
-        if relative.parts[0] in {".vscode", "builds"}:
+        if relative.parts[0] in ignore:
             continue
 
         archive_name = (Path(root.name) / relative).as_posix()
