@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "name": "Violet Palm",
+  "name": "Violet Torchere Tree",
   "spriteType": "OBJECT",
   "spriteClass": "OBJECT",
   "nDir": 4,
   "imageFile": "vid/kho_violet_palm.vid",
   "names": {
-    "ru": "Фиолетовая пальма"
+    "ru": "Фиолетовое дерево-торшер"
   }
 }

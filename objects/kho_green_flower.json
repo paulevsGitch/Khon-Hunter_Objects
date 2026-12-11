@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "name": "Green Flower",
+  "name": "Green Lilypad Plant",
   "spriteType": "OBJECT",
   "spriteClass": "OBJECT",
   "nDir": 5,
   "imageFile": "vid/kho_green_flower.vid",
   "names": {
-    "ru": "Зеленый цветок"
+    "ru": "Зеленое растение-кувшинка"
   }
 }

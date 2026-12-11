@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "name": "Blue Mushroom Tree",
+  "name": "Blue Toadstool Tree",
   "spriteType": "OBJECT",
   "spriteClass": "OBJECT",
   "nDir": 4,
   "imageFile": "vid/kho_blue_mushroom_tree.vid",
   "names": {
-    "ru": "Синее грибное дерево"
+    "ru": "Синее дерево-поганка"
   }
 }

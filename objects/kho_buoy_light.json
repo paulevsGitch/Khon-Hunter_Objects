@@ -9,5 +9,8 @@
   "sizeY": 64,
   "sizeZ": 1,
   "imageFile": "vid/kho_buoy_light-[10F].vid",
+  "animations": {
+    "STAND": { "frames": 10 }
+  },
   "syncWithParent": 1
 }

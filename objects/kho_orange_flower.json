@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "name": "Orange Flower",
+  "name": "Dark Chanterelle Plant",
   "spriteType": "OBJECT",
   "spriteClass": "OBJECT",
   "nDir": 5,
   "imageFile": "vid/kho_orange_flower.vid",
   "names": {
-    "ru": "Оранжевый цветок"
+    "ru": "Темное растение-лисичка"
   }
 }

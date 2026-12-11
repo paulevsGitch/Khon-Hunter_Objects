@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "name": "Green River Tree",
+  "name": "Green Glazed Tree",
   "spriteType": "OBJECT",
   "spriteClass": "OBJECT",
   "nDir": 4,
   "imageFile": "vid/kho_green_river_tree.vid",
   "names": {
-    "ru": "Зелёное речное дерево"
+    "ru": "Зеленое глазурное дерево"
   }
 }
