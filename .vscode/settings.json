@@ -1,0 +1,12 @@
+{
+	"json.schemas": [
+		{
+			"fileMatch": [ "**/objects/*.json" ],
+			"url": "https://raw.githubusercontent.com/Dysprohol/OpenLocoland/refs/heads/main/docs/schema/object.schema.json"
+		},
+		{
+			"fileMatch": [ "**/mod.json" ],
+			"url": "https://raw.githubusercontent.com/Dysprohol/OpenLocoland/refs/heads/main/docs/schema/mod.schema.json"
+		}
+	]
+}

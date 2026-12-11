@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "Swamp Rock",
+  "spriteType": "OBJECT",
+  "spriteClass": "OBJECT",
+  "nDir": 4,
+  "imageFile": "vid/kho_river_rock.vid",
+  "names": {
+    "ru": "Болотный Камень"
+  }
+}

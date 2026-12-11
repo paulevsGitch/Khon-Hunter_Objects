@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "Umbrella Tree",
+  "spriteType": "OBJECT",
+  "spriteClass": "OBJECT",
+  "nDir": 5,
+  "imageFile": "vid/kho_umbrella_tree.vid",
+  "names": {
+    "ru": "Зонтичное дерево"
+  }
+}

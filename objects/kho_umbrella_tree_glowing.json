@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "name": "Umbrella Tree (Glowing)",
+  "spriteType": "OBJECT",
+  "spriteClass": "OBJECT",
+  "linkOffsetY": 28,
+  "linkNvid": "kho_umbrella_tree_light",
+  "altitude": 0,
+  "nDir": 5,
+  "imageFile": "vid/kho_umbrella_tree.vid",
+  "names": {
+    "ru": "Зонтичное дерево (Светящееся)"
+  }
+}

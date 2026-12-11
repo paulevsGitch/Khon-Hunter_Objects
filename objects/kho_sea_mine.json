@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "name": "Sea Mine",
+  "spriteType": "OBJECT",
+  "spriteClass": "OBJECT",
+  "imageFile": "vid/kho_sea_mine.vid",
+  "animations": {
+    "STAND": { "frames": 32 }
+  },
+  "names": {
+    "ru": "Морская мина"
+  }
+}

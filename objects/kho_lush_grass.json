@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "Lush Grass",
+  "spriteType": "OBJECT",
+  "spriteClass": "OBJECT",
+  "nDir": 11,
+  "imageFile": "vid/kho_lush_grass.vid",
+  "names": {
+    "ru": "Пышная трава"
+  }
+}

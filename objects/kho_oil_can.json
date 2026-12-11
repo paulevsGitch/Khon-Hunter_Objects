@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "name": "Oil Can",
+  "spriteType": "OBJECT",
+  "spriteClass": "OBJECT",
+  "imageFile": "vid/kho_oil_can.vid",
+  "animations": {
+    "STAND": { "frames": 32 }
+  },
+  "names": {
+    "ru": "Маслёнка"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "Chip Plant",
+  "spriteType": "OBJECT",
+  "spriteClass": "OBJECT",
+  "nDir": 5,
+  "imageFile": "vid/kho_chip_plant.vid",
+  "names": {
+    "ru": "Растение-фишка"
+  }
+}

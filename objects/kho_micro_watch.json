@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "name": "Micro Watch",
+  "spriteType": "OBJECT",
+  "spriteClass": "OBJECT",
+  "imageFile": "vid/kho_micro_watch.vid",
+  "animations": {
+    "STAND": { "frames": 16 }
+  },
+  "names": {
+    "ru": "Микро-часы"
+  }
+}

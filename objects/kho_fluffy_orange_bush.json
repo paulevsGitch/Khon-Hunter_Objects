@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "Fluffy Orange Bush",
+  "spriteType": "OBJECT",
+  "spriteClass": "OBJECT",
+  "nDir": 8,
+  "imageFile": "vid/kho_fluffy_orange_bush.vid",
+  "names": {
+    "ru": "Пушистый оранжевый куст"
+  }
+}

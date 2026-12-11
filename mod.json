@@ -1,0 +1,42 @@
+{
+	"format": 1,
+	"name": "Khon-Hunter Objects",
+	"version": "0.4",
+	"author": "paulevs",
+	"description": "A mod that adds objects from \"Khon-Hunter\" game, a pre-Locoland small game made by Gromada team for themselves.",
+	"openlocoland": "0.2.15",
+	"order": [
+		"kho_umbrella_tree_light",
+		"kho_buoy_light",
+
+		"kho_green_river_tree",
+		"kho_blue_mushroom_tree",
+		"kho_violet_palm",
+		"kho_umbrella_tree",
+		"kho_umbrella_tree_glowing",
+		
+		"kho_fluffy_orange_bush",
+		"kho_green_bush",
+		"kho_yellow_bush",
+		
+		"kho_purple_reed",
+		"kho_green_flower",
+		"kho_chip_plant",
+		"kho_orange_flower",
+		"kho_sedge",
+		"kho_sundew",
+		
+		"kho_blue_grass",
+		"kho_lush_grass",
+		"kho_small_lush_grass",
+		
+		"kho_swamp_rock",
+		"kho_river_rock",
+		"kho_boulder",
+		
+		"kho_buoy",
+		"kho_oil_can",
+		"kho_sea_mine",
+		"kho_micro_watch"
+	]
+}

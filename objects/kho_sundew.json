@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "Sundew",
+  "spriteType": "OBJECT",
+  "spriteClass": "OBJECT",
+  "nDir": 16,
+  "imageFile": "vid/kho_sundew.vid",
+  "names": {
+    "ru": "Росянка"
+  }
+}

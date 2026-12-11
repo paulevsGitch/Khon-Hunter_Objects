@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "name": "Buoy Light",
+  "spriteType": "OBJECT",
+  "spriteClass": "OBJECT",
+  "flags": "OWN_COLOURS|P_DblLight|P_SkipMapEd",
+  "moveMask": 15,
+  "sizeX": 64,
+  "sizeY": 64,
+  "sizeZ": 1,
+  "imageFile": "vid/kho_buoy_light-[10F].vid",
+  "syncWithParent": 1
+}

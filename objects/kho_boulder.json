@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "name": "Boulder",
+  "spriteType": "OBJECT",
+  "spriteClass": "OBJECT",
+  "imageFile": "vid/kho_boulder.vid",
+  "names": {
+    "ru": "Валун"
+  }
+}
