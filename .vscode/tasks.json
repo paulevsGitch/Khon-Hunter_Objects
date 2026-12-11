@@ -1,26 +1,46 @@
 {
-	"version": "2.0.0",
-	"tasks": [
-		{
-			"label": "Build Mod",
-			"type": "process",
-			"command": "python",
-			"args": [
-				"${workspaceFolder}/.vscode/build_mod.py"
-			],
-			"options": {
-				"cwd": "${workspaceFolder}"
-			},
-			"problemMatcher": [],
-			"group": {
-				"kind": "build",
-				"isDefault": true
-			},
-			"presentation": {
-				"reveal": "always",
-				"panel": "shared",
-				"clear": true
-			}
-		}
-	]
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Mod",
+            "type": "process",
+            "command": "python",
+            "args": [
+                "${workspaceFolder}/.vscode/build_mod.py"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Release Mod",
+            "type": "process",
+            "command": "python",
+            "args": [
+                "${workspaceFolder}/.vscode/release_mod.py"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "dependsOn": "Build Mod",
+            "dependsOrder": "sequence",
+            "problemMatcher": [],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        }
+    ]
 }

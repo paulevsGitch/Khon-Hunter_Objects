@@ -17,21 +17,21 @@ root = Path.cwd()
 json_path = root / "mod.json"
 
 if not json_path.is_file():
-	raise SystemExit("Ошибка: в корне рабочей папки не найден mod.json")
+	raise SystemExit("ERROR: mod.json not found in project root folder")
 
 try:
 	data = json.loads(json_path.read_text(encoding="utf-8-sig"))
 except json.JSONDecodeError as e:
-	raise SystemExit(f"Ошибка разбора mod.json: {e}")
+	raise SystemExit(f"ERROR: Incorrect mod.json: {e}")
 
 if not isinstance(data, dict):
-	raise SystemExit("Ошибка: корневой элемент mod.json должен быть JSON-объектом")
+	raise SystemExit("ERROR: mod.json must be JSON-object")
 
 mod_name = str(data.get("name", "")).strip()
 version = str(data.get("version", "")).strip()
 
 if not mod_name or not version:
-	raise SystemExit("Ошибка: в mod.json должны быть заданы name и version")
+	raise SystemExit("ERROR: mod.json must contain name and version")
 
 archive_base = re.sub(r"\s+", "_", mod_name)
 archive_base = re.sub(
@@ -41,7 +41,7 @@ archive_base = re.sub(
 ).strip("._ ")
 
 if not archive_base:
-	raise SystemExit("Ошибка: некорректное значение name в mod.json")
+	raise SystemExit("ERROR: incorrect name in mod.json")
 
 builds_dir = root / "builds"
 builds_dir.mkdir(parents=True, exist_ok=True)
