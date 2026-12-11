@@ -6,6 +6,10 @@
   "nDir": 4,
   "imageFile": "vid/kho_green_river_tree.vid",
   "names": {
-    "ru": "Зеленое глазурное дерево"
+    "ru": "Зеленое глазурное дерево",
+    "pl": "Zielone glazurowane drzewo",
+    "cz": "Zelený glazovaný strom",
+    "de": "Grün glasierter Baum",
+    "hu": "Zöld mázas fa"
   }
 }

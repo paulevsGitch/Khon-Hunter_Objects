@@ -6,6 +6,10 @@
   "nDir": 4,
   "imageFile": "vid/kho_sedge.vid",
   "names": {
-    "ru": "Осока"
+    "ru": "Осока",
+    "pl": "Turzyca",
+    "cz": "Ostřice",
+    "de": "Segge",
+    "hu": "Sás"
   }
 }

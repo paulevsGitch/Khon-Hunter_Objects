@@ -6,6 +6,10 @@
   "nDir": 5,
   "imageFile": "vid/kho_green_bush.vid",
   "names": {
-    "ru": "Зеленое растение-корона"
+    "ru": "Зеленое растение-корона",
+    "pl": "Zielona roślina-korona",
+    "cz": "Zelená korunní rostlina",
+    "de": "Grüne Kronenpflanze",
+    "hu": "Zöld koronás növény"
   }
 }

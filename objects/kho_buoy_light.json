@@ -10,7 +10,15 @@
   "sizeZ": 1,
   "imageFile": "vid/kho_buoy_light-[10F].vid",
   "animations": {
-    "STAND": { "frames": 10 }
+    "STAND": {
+      "frames": 10
+    }
   },
-  "syncWithParent": 1
+  "syncWithParent": 1,
+  "names": {
+    "pl": "Lampka boi",
+    "cz": "Světlo bóje",
+    "de": "Bojenleuchte",
+    "hu": "Bójalámpa"
+  }
 }

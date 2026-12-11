@@ -5,9 +5,15 @@
   "spriteClass": "OBJECT",
   "imageFile": "vid/kho_oil_can.vid",
   "animations": {
-    "STAND": { "frames": 32 }
+    "STAND": {
+      "frames": 32
+    }
   },
   "names": {
-    "ru": "Масленка"
+    "ru": "Масленка",
+    "pl": "Oliwiarka",
+    "cz": "Olejnička",
+    "de": "Ölkännchen",
+    "hu": "Olajozókanna"
   }
 }

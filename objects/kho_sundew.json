@@ -6,6 +6,10 @@
   "nDir": 16,
   "imageFile": "vid/kho_sundew.vid",
   "names": {
-    "ru": "Росянка"
+    "ru": "Росянка",
+    "pl": "Rosiczka",
+    "cz": "Rosnatka",
+    "de": "Sonnentau",
+    "hu": "Harmatfű"
   }
 }

@@ -6,6 +6,10 @@
   "nDir": 5,
   "imageFile": "vid/kho_orange_flower.vid",
   "names": {
-    "ru": "Темное растение-лисичка"
+    "ru": "Темное растение-лисичка",
+    "pl": "Ciemna roślina-kurka",
+    "cz": "Tmavá lišková rostlina",
+    "de": "Dunkle Pfifferlingpflanze",
+    "hu": "Sötét rókagomba-növény"
   }
 }

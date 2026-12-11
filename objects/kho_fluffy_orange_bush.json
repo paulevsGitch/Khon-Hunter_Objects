@@ -6,6 +6,10 @@
   "nDir": 8,
   "imageFile": "vid/kho_fluffy_orange_bush.vid",
   "names": {
-    "ru": "Пушистый оранжевый куст"
+    "ru": "Пушистый оранжевый куст",
+    "pl": "Puszysty pomarańczowy krzew",
+    "cz": "Načechraný oranžový keř",
+    "de": "Flauschiger orangefarbener Busch",
+    "hu": "Bolyhos narancssárga bokor"
   }
 }

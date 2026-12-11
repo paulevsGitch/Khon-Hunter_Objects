@@ -6,6 +6,10 @@
   "nDir": 5,
   "imageFile": "vid/kho_yellow_bush.vid",
   "names": {
-    "ru": "Желтый куст"
+    "ru": "Желтый куст",
+    "pl": "Żółty krzew",
+    "cz": "Žlutý keř",
+    "de": "Gelber Busch",
+    "hu": "Sárga bokor"
   }
 }

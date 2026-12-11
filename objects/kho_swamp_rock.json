@@ -6,6 +6,10 @@
   "nDir": 4,
   "imageFile": "vid/kho_swamp_rock.vid",
   "names": {
-    "ru": "Болотный камень"
+    "ru": "Болотный камень",
+    "pl": "Kamień bagienny",
+    "cz": "Bažinný kámen",
+    "de": "Sumpfstein",
+    "hu": "Mocsári kő"
   }
 }

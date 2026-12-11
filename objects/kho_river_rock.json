@@ -6,6 +6,10 @@
   "nDir": 4,
   "imageFile": "vid/kho_river_rock.vid",
   "names": {
-    "ru": "Болотный Камень"
+    "ru": "Болотный Камень",
+    "pl": "Kamień bagienny",
+    "cz": "Bažinný kámen",
+    "de": "Sumpfstein",
+    "hu": "Mocsári kő"
   }
 }

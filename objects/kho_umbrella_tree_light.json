@@ -10,6 +10,14 @@
   "sizeZ": 1,
   "imageFile": "vid/kho_umbrella_tree_light-[20F].vid",
   "animations": {
-    "STAND": { "frames": 20 }
+    "STAND": {
+      "frames": 20
+    }
+  },
+  "names": {
+    "pl": "Lampka drzewa parasolowego",
+    "cz": "Lampa deštníkového stromu",
+    "de": "Schirmbaumleuchte",
+    "hu": "Esernyőfa-lámpa"
   }
 }

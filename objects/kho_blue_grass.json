@@ -6,6 +6,10 @@
   "nDir": 5,
   "imageFile": "vid/kho_blue_grass.vid",
   "names": {
-    "ru": "Синяя трава"
+    "ru": "Синяя трава",
+    "pl": "Niebieska trawa",
+    "cz": "Modrá tráva",
+    "de": "Blaues Gras",
+    "hu": "Kék fű"
   }
 }

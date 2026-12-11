@@ -6,6 +6,10 @@
   "nDir": 5,
   "imageFile": "vid/kho_green_flower.vid",
   "names": {
-    "ru": "Зеленое растение-кувшинка"
+    "ru": "Зеленое растение-кувшинка",
+    "pl": "Zielona roślina-lilia wodna",
+    "cz": "Zelená leknínová rostlina",
+    "de": "Grüne Seerosenpflanze",
+    "hu": "Zöld tavirózsanövény"
   }
 }

@@ -7,9 +7,15 @@
   "linkNvid": "kho_buoy_light",
   "imageFile": "vid/kho_buoy.vid",
   "animations": {
-    "STAND": { "frames": 10 }
+    "STAND": {
+      "frames": 10
+    }
   },
   "names": {
-    "ru": "Буй"
+    "ru": "Буй",
+    "pl": "Boja",
+    "cz": "Bóje",
+    "de": "Boje",
+    "hu": "Bója"
   }
 }

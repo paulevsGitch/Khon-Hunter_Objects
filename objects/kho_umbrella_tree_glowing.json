@@ -9,6 +9,10 @@
   "nDir": 5,
   "imageFile": "vid/kho_umbrella_tree.vid",
   "names": {
-    "ru": "Зонтичное дерево (Светящееся)"
+    "ru": "Зонтичное дерево (Светящееся)",
+    "pl": "Świecące drzewo parasolowe",
+    "cz": "Svítící deštníkový strom",
+    "de": "Leuchtender Schirmbaum",
+    "hu": "Világító esernyőfa"
   }
 }

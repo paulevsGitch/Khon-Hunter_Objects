@@ -6,6 +6,10 @@
   "nDir": 11,
   "imageFile": "vid/kho_lush_grass.vid",
   "names": {
-    "ru": "Пышная трава"
+    "ru": "Пышная трава",
+    "pl": "Bujna trawa",
+    "cz": "Bujná tráva",
+    "de": "Üppiges Gras",
+    "hu": "Dús fű"
   }
 }

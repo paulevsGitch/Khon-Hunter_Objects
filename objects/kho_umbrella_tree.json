@@ -6,6 +6,10 @@
   "nDir": 5,
   "imageFile": "vid/kho_umbrella_tree.vid",
   "names": {
-    "ru": "Зонтичное дерево"
+    "ru": "Зонтичное дерево",
+    "pl": "Drzewo parasolowe",
+    "cz": "Deštníkový strom",
+    "de": "Schirmbaum",
+    "hu": "Esernyőfa"
   }
 }

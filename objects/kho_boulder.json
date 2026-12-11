@@ -5,6 +5,10 @@
   "spriteClass": "OBJECT",
   "imageFile": "vid/kho_boulder.vid",
   "names": {
-    "ru": "Валун"
+    "ru": "Валун",
+    "pl": "Głaz",
+    "cz": "Balvan",
+    "de": "Felsbrocken",
+    "hu": "Sziklatömb"
   }
 }
