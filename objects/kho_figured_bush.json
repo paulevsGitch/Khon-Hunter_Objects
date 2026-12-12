@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "name": "Figured Bush",
+  "spriteType": "OBJECT",
+  "spriteClass": "OBJECT",
+  "nDir": 12,
+  "imageFile": "vid/kho_figured_bush.vid",
+  "names": {
+    "ru": "Фигурный Куст",
+    "pl": "Krzak figurowy",
+    "cz": "Obrázek keře",
+    "de": "Figurenbusch",
+    "hu": "Ábra bokor"
+  }
+}
