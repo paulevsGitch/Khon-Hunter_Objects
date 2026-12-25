@@ -1,14 +1,14 @@
 {
-  "format": 1,
-  "name": "Boulder",
-  "spriteType": "OBJECT",
-  "spriteClass": "OBJECT",
-  "imageFile": "vid/kho_boulder.vid",
-  "names": {
-    "ru": "Валун",
-    "pl": "Głaz",
-    "cz": "Balvan",
-    "de": "Felsbrocken",
-    "hu": "Sziklatömb"
-  }
+	"format": 1,
+	"name": "Boulder",
+	"spriteType": "OBJECT",
+	"spriteClass": "OBJECT",
+	"imageFile": "vid/kho_boulder.vid",
+	"names": {
+		"ru": "Валун",
+		"pl": "Głaz",
+		"cz": "Balvan",
+		"de": "Felsbrocken",
+		"hu": "Sziklatömb"
+	}
 }

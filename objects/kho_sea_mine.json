@@ -1,19 +1,19 @@
 {
-  "format": 1,
-  "name": "Sea Mine",
-  "spriteType": "OBJECT",
-  "spriteClass": "OBJECT",
-  "imageFile": "vid/kho_sea_mine.vid",
-  "animations": {
-    "STAND": {
-      "frames": 32
-    }
-  },
-  "names": {
-    "ru": "Морская мина",
-    "pl": "Mina morska",
-    "cz": "Mořská mina",
-    "de": "Seemine",
-    "hu": "Tengeri akna"
-  }
+	"format": 1,
+	"name": "Sea Mine",
+	"spriteType": "OBJECT",
+	"spriteClass": "OBJECT",
+	"imageFile": "vid/kho_sea_mine.vid",
+	"animations": {
+		"STAND": {
+			"frames": 32
+		}
+	},
+	"names": {
+		"ru": "Морская мина",
+		"pl": "Mina morska",
+		"cz": "Mořská mina",
+		"de": "Seemine",
+		"hu": "Tengeri akna"
+	}
 }

@@ -1,15 +1,15 @@
 {
-  "format": 1,
-  "name": "Small Lush Grass",
-  "spriteType": "OBJECT",
-  "spriteClass": "OBJECT",
-  "nDir": 6,
-  "imageFile": "vid/kho_small_lush_grass.vid",
-  "names": {
-    "ru": "Небольшая пышная трава",
-    "pl": "Mała bujna trawa",
-    "cz": "Malá bujná tráva",
-    "de": "Kleines üppiges Gras",
-    "hu": "Kis dús fű"
-  }
+	"format": 1,
+	"name": "Small Lush Grass",
+	"spriteType": "OBJECT",
+	"spriteClass": "OBJECT",
+	"nDir": 6,
+	"imageFile": "vid/kho_small_lush_grass.vid",
+	"names": {
+		"ru": "Небольшая пышная трава",
+		"pl": "Mała bujna trawa",
+		"cz": "Malá bujná tráva",
+		"de": "Kleines üppiges Gras",
+		"hu": "Kis dús fű"
+	}
 }

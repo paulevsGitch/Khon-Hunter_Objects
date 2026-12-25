@@ -1,15 +1,15 @@
 {
-  "format": 1,
-  "name": "Green Glazed Tree",
-  "spriteType": "OBJECT",
-  "spriteClass": "OBJECT",
-  "nDir": 4,
-  "imageFile": "vid/kho_green_river_tree.vid",
-  "names": {
-    "ru": "Зеленое глазурное дерево",
-    "pl": "Zielone glazurowane drzewo",
-    "cz": "Zelený glazovaný strom",
-    "de": "Grün glasierter Baum",
-    "hu": "Zöld mázas fa"
-  }
+	"format": 1,
+	"name": "Green Glazed Tree",
+	"spriteType": "OBJECT",
+	"spriteClass": "OBJECT",
+	"nDir": 4,
+	"imageFile": "vid/kho_green_river_tree.vid",
+	"names": {
+		"ru": "Зеленое глазурное дерево",
+		"pl": "Zielone glazurowane drzewo",
+		"cz": "Zelený glazovaný strom",
+		"de": "Grün glasierter Baum",
+		"hu": "Zöld mázas fa"
+	}
 }

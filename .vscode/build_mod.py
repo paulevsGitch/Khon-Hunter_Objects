@@ -7,7 +7,7 @@ ignore = {
 	".vscode",
 	"builds",
 	"README.md",
-	"khon_hunter_logo.png",
+	"icon.png",
 	".gitignore",
 	"LICENSE",
 	".git"

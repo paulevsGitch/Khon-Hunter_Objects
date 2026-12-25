@@ -1,15 +1,15 @@
 {
-  "format": 1,
-  "name": "Fluffy Orange Bush",
-  "spriteType": "OBJECT",
-  "spriteClass": "OBJECT",
-  "nDir": 8,
-  "imageFile": "vid/kho_fluffy_orange_bush.vid",
-  "names": {
-    "ru": "Пушистый оранжевый куст",
-    "pl": "Puszysty pomarańczowy krzew",
-    "cz": "Načechraný oranžový keř",
-    "de": "Flauschiger orangefarbener Busch",
-    "hu": "Bolyhos narancssárga bokor"
-  }
+	"format": 1,
+	"name": "Fluffy Orange Bush",
+	"spriteType": "OBJECT",
+	"spriteClass": "OBJECT",
+	"nDir": 8,
+	"imageFile": "vid/kho_fluffy_orange_bush.vid",
+	"names": {
+		"ru": "Пушистый оранжевый куст",
+		"pl": "Puszysty pomarańczowy krzew",
+		"cz": "Načechraný oranžový keř",
+		"de": "Flauschiger orangefarbener Busch",
+		"hu": "Bolyhos narancssárga bokor"
+	}
 }

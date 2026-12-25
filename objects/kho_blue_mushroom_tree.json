@@ -1,15 +1,15 @@
 {
-  "format": 1,
-  "name": "Blue Toadstool Tree",
-  "spriteType": "OBJECT",
-  "spriteClass": "OBJECT",
-  "nDir": 4,
-  "imageFile": "vid/kho_blue_mushroom_tree.vid",
-  "names": {
-    "ru": "Синее дерево-поганка",
-    "pl": "Niebieskie drzewo-grzyb",
-    "cz": "Modrý houbový strom",
-    "de": "Blauer Pilzbaum",
-    "hu": "Kék gombafa"
-  }
+	"format": 1,
+	"name": "Blue Toadstool Tree",
+	"spriteType": "OBJECT",
+	"spriteClass": "OBJECT",
+	"nDir": 4,
+	"imageFile": "vid/kho_blue_mushroom_tree.vid",
+	"names": {
+		"ru": "Синее дерево-поганка",
+		"pl": "Niebieskie drzewo-grzyb",
+		"cz": "Modrý houbový strom",
+		"de": "Blauer Pilzbaum",
+		"hu": "Kék gombafa"
+	}
 }

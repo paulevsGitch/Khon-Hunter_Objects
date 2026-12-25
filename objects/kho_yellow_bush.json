@@ -1,15 +1,15 @@
 {
-  "format": 1,
-  "name": "Yellow Bush",
-  "spriteType": "OBJECT",
-  "spriteClass": "OBJECT",
-  "nDir": 5,
-  "imageFile": "vid/kho_yellow_bush.vid",
-  "names": {
-    "ru": "Желтый куст",
-    "pl": "Żółty krzew",
-    "cz": "Žlutý keř",
-    "de": "Gelber Busch",
-    "hu": "Sárga bokor"
-  }
+	"format": 1,
+	"name": "Yellow Bush",
+	"spriteType": "OBJECT",
+	"spriteClass": "OBJECT",
+	"nDir": 5,
+	"imageFile": "vid/kho_yellow_bush.vid",
+	"names": {
+		"ru": "Желтый куст",
+		"pl": "Żółty krzew",
+		"cz": "Žlutý keř",
+		"de": "Gelber Busch",
+		"hu": "Sárga bokor"
+	}
 }

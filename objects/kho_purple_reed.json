@@ -1,15 +1,15 @@
 {
-  "format": 1,
-  "name": "Purple Reed",
-  "spriteType": "OBJECT",
-  "spriteClass": "OBJECT",
-  "nDir": 8,
-  "imageFile": "vid/kho_purple_reed.vid",
-  "names": {
-    "ru": "Фиолетовый тростник",
-    "pl": "Fioletowa trzcina",
-    "cz": "Fialový rákos",
-    "de": "Violettes Schilf",
-    "hu": "Lila nád"
-  }
+	"format": 1,
+	"name": "Purple Reed",
+	"spriteType": "OBJECT",
+	"spriteClass": "OBJECT",
+	"nDir": 8,
+	"imageFile": "vid/kho_purple_reed.vid",
+	"names": {
+		"ru": "Фиолетовый тростник",
+		"pl": "Fioletowa trzcina",
+		"cz": "Fialový rákos",
+		"de": "Violettes Schilf",
+		"hu": "Lila nád"
+	}
 }

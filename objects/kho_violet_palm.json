@@ -1,15 +1,15 @@
 {
-  "format": 1,
-  "name": "Violet Torchere Tree",
-  "spriteType": "OBJECT",
-  "spriteClass": "OBJECT",
-  "nDir": 4,
-  "imageFile": "vid/kho_violet_palm.vid",
-  "names": {
-    "ru": "Фиолетовое дерево-торшер",
-    "pl": "Fioletowe drzewo-lampa podłogowa",
-    "cz": "Fialový strom-lampa",
-    "de": "Violetter Stehlampenbaum",
-    "hu": "Lila állólámpa-fa"
-  }
+	"format": 1,
+	"name": "Violet Torchere Tree",
+	"spriteType": "OBJECT",
+	"spriteClass": "OBJECT",
+	"nDir": 4,
+	"imageFile": "vid/kho_violet_palm.vid",
+	"names": {
+		"ru": "Фиолетовое дерево-торшер",
+		"pl": "Fioletowe drzewo-lampa podłogowa",
+		"cz": "Fialový strom-lampa",
+		"de": "Violetter Stehlampenbaum",
+		"hu": "Lila állólámpa-fa"
+	}
 }

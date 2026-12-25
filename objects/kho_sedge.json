@@ -1,15 +1,15 @@
 {
-  "format": 1,
-  "name": "Sedge",
-  "spriteType": "OBJECT",
-  "spriteClass": "OBJECT",
-  "nDir": 4,
-  "imageFile": "vid/kho_sedge.vid",
-  "names": {
-    "ru": "Осока",
-    "pl": "Turzyca",
-    "cz": "Ostřice",
-    "de": "Segge",
-    "hu": "Sás"
-  }
+	"format": 1,
+	"name": "Sedge",
+	"spriteType": "OBJECT",
+	"spriteClass": "OBJECT",
+	"nDir": 4,
+	"imageFile": "vid/kho_sedge.vid",
+	"names": {
+		"ru": "Осока",
+		"pl": "Turzyca",
+		"cz": "Ostřice",
+		"de": "Segge",
+		"hu": "Sás"
+	}
 }

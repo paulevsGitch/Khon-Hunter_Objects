@@ -1,7 +1,7 @@
 # Khon-Hunter_Objects
 
 <p align="center">
-<img src="khon_hunter_logo.png" alt="Описание" width="300" height="300">
+<img src="icon.png" alt="Описание" width="300" height="300">
 </p>
 
 

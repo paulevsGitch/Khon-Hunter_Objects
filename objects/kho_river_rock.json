@@ -1,15 +1,15 @@
 {
-  "format": 1,
-  "name": "Swamp Rock",
-  "spriteType": "OBJECT",
-  "spriteClass": "OBJECT",
-  "nDir": 4,
-  "imageFile": "vid/kho_river_rock.vid",
-  "names": {
-    "ru": "Болотный Камень",
-    "pl": "Kamień bagienny",
-    "cz": "Bažinný kámen",
-    "de": "Sumpfstein",
-    "hu": "Mocsári kő"
-  }
+	"format": 1,
+	"name": "Swamp Rock",
+	"spriteType": "OBJECT",
+	"spriteClass": "OBJECT",
+	"nDir": 4,
+	"imageFile": "vid/kho_river_rock.vid",
+	"names": {
+		"ru": "Болотный Камень",
+		"pl": "Kamień bagienny",
+		"cz": "Bažinný kámen",
+		"de": "Sumpfstein",
+		"hu": "Mocsári kő"
+	}
 }

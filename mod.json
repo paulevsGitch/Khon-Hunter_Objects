@@ -1,14 +1,11 @@
 {
 	"format": 1,
 	"name": "Khon-Hunter Objects",
-	"version": "0.5",
+	"version": "0.6",
 	"author": "paulevs",
 	"description": "A mod that adds objects from \"Khon-Hunter\" game, a pre-Locoland small game made by Gromada team for themselves.",
-	"openlocoland": "0.2.15",
+	"openlocoland": "0.2.15-beta.5",
 	"order": [
-		"kho_umbrella_tree_light",
-		"kho_buoy_light",
-
 		"kho_green_river_tree",
 		"kho_blue_mushroom_tree",
 		"kho_violet_palm",

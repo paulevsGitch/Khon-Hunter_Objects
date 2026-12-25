@@ -1,21 +1,39 @@
 {
-  "format": 1,
-  "name": "Buoy",
-  "spriteType": "OBJECT",
-  "spriteClass": "OBJECT",
-  "linkOffsetY": 32,
-  "linkNvid": "kho_buoy_light",
-  "imageFile": "vid/kho_buoy.vid",
-  "animations": {
-    "STAND": {
-      "frames": 10
-    }
-  },
-  "names": {
-    "ru": "Буй",
-    "pl": "Boja",
-    "cz": "Bóje",
-    "de": "Boje",
-    "hu": "Bója"
-  }
+	"format": 1,
+	"name": "Buoy",
+	"spriteType": "OBJECT",
+	"spriteClass": "OBJECT",
+	"linkOffsetY": 32,
+	"imageFile": "vid/kho_buoy.vid",
+	"animations": {
+		"STAND": {
+			"frames": 10
+		}
+	},
+	"linkNvid": {
+		"name": "Buoy Light",
+		"spriteType": "OBJECT",
+		"spriteClass": "OBJECT",
+		"flags": "OWN_COLOURS|P_DblLight|P_SkipMapEd",
+		"nightLight": 2,
+		"gammaR": "40",
+		"moveMask": 15,
+		"sizeX": 64,
+		"sizeY": 64,
+		"sizeZ": 1,
+		"imageFile": "vid/kho_buoy_light-[10F].vid",
+		"animations": {
+			"STAND": {
+				"frames": 10
+			}
+		},
+		"syncWithParent": true
+	},
+	"names": {
+		"ru": "Буй",
+		"pl": "Boja",
+		"cz": "Bóje",
+		"de": "Boje",
+		"hu": "Bója"
+	}
 }
