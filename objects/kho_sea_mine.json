@@ -15,5 +15,8 @@
 		"cz": "Mořská mina",
 		"de": "Seemine",
 		"hu": "Tengeri akna"
+	},
+	"palette": {
+		"group": "GroupKHON HUNTER OBJECTS"
 	}
 }

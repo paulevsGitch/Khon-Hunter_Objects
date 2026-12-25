@@ -195,7 +195,7 @@ def main():
     run(
         [
             "gh", "release", "create", tag, str(archive_path),
-            "--title", tag,
+            "--title", mod_name + " " + tag,
             "--notes", release_notes,
             "--verify-tag",
         ]

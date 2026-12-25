@@ -11,5 +11,8 @@
 		"cz": "Žetonová rostlina",
 		"de": "Jetonpflanze",
 		"hu": "Zsetonnövény"
+	},
+	"palette": {
+		"group": "GroupKHON HUNTER OBJECTS"
 	}
 }

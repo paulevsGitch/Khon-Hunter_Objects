@@ -11,5 +11,8 @@
 		"cz": "Zelená korunní rostlina",
 		"de": "Grüne Kronenpflanze",
 		"hu": "Zöld koronás növény"
+	},
+	"palette": {
+		"group": "GroupKHON HUNTER OBJECTS"
 	}
 }

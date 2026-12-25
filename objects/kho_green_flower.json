@@ -11,5 +11,8 @@
 		"cz": "Zelená leknínová rostlina",
 		"de": "Grüne Seerosenpflanze",
 		"hu": "Zöld tavirózsanövény"
+	},
+	"palette": {
+		"group": "GroupKHON HUNTER OBJECTS"
 	}
 }
